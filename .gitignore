@@ -1,10 +1,21 @@
+# Ignore everything
 *
-!*.*
+
+# Allow entering subfolders
 !*/
 
-*.exe
+# Allow only these files
+!.gitignore
+!*.cpp
+!*.c
+!*.txt
+!*.in
+!*.out
+
+# Ignored exceptions
 tempCodeRunnerFile.cpp
-.vscode
-.idea
-*.dSYM
+.vscode/
+.idea/
+*.dSYM/
 *.dSYM.zip
+.DS_Store
